@@ -107,7 +107,7 @@ Also turn off three-finger *Look up*, three-finger *Swipe between pages* and thr
 
 ---
 
-## ⚙️ Settings
+## 🎛 Settings
 
 Click the hand icon in the menu bar to change:
 
@@ -159,7 +159,7 @@ fiske/
 
 ---
 
-## ⚠️ Limitations
+## 🚧 Limitations
 
 - Finger positions come from Apple's private `MultitouchSupport` framework. A macOS update could break it, and the app can't be distributed on the App Store.
 - Only the default trackpad is read.
